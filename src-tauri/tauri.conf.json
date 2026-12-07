@@ -4,16 +4,6 @@
   "version": "3.21.0",
   "app": {
     "withGlobalTauri": false,
-    "windows": [
-      {
-        "title": "Weekly",
-        "width": 550,
-        "height": 447,
-        "resizable": false,
-        "fullscreen": false,
-        "maximizable": false
-      }
-    ],
     "security": {
       "headers": {},
       "csp": null
